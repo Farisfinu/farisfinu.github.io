@@ -23,7 +23,7 @@ camino:
   doc_img_url: "/images/cwp/"
   cover_img_url: "/images/covers/"
   nav_profile:
-    img_url: "/images/linkedin-photo.jpg"
+    img_url: "images/your-photo-name.jpg"
     flat: false
   theme:
     font: 'Inter'
