@@ -11,7 +11,7 @@ plugins:
   - jekyll-feed
 
 webmaster_email: matthewguisme@gmail.com
-copyright: "© {{ site.time | date: '%Y' }} Matthew Gu. All rights reserved."
+copyright: "© 2026 Matthew Gu. All rights reserved."
 
 navigation:
   - name: "Home"
