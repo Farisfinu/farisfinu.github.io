@@ -9,8 +9,8 @@ Hi! I'm a CS + IE student at Northeastern fascinated by robotics and autonomous 
 
 ## Contact
 
-- **Email:** [matthewguisme@gmail.com](mailto:matthewguisme@gmail.com)
-- **School email:** [gu.ma@northeastern.edu](mailto:gu.ma@northeastern.edu)
-- **LinkedIn:** [linkedin.com/in/iammg](https://www.linkedin.com/in/iammg/)
-- **GitHub:** [github.com/matthewygu](https://github.com/matthewygu)
-- **CV:** [Download PDF](/files/cv.pdf)
+**Email:** [matthewguisme@gmail.com](mailto:matthewguisme@gmail.com)
+**School email:** [gu.ma@northeastern.edu](mailto:gu.ma@northeastern.edu)
+**LinkedIn:** [linkedin.com/in/iammg](https://www.linkedin.com/in/iammg/)
+**GitHub:** [github.com/matthewygu](https://github.com/matthewygu)
+**CV:** [Download PDF](/files/cv.pdf)
