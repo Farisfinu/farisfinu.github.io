@@ -5,7 +5,7 @@ title: About
 
 # Hi, I'm Matthew
 
-Hi! I'm a CS + IE student at Northeastern fascinated by robotics and autonomous systems, particularly drones and autonomous cars. My goal is to be effective at creating change by acquiring technical depth to build from first principles and operational judgment to make real systems work at scale - the latter is why I chose to study IE. Nice to meet you! Always happy to connect.
+Hi! I'm a CS + IE student at Northeastern fascinated by robotics and autonomous systems, particularly drones and autonomous cars. My goal is to be effective at creating change by acquiring technical depth to build from first principles and operational judgment to make real systems work at scale - the latter is why I chose to study IE. Nice to meet you!
 
 ## Contact
 
