@@ -14,10 +14,10 @@ webmaster_email: matthewguisme@gmail.com
 copyright: "© 2026 Matthew Gu. All rights reserved."
 
 navigation:
-  - name: "Home"
+  - name: "About"
     link: "/index.html"
-  - name: "Blog"
-    link: "/blog.html"
+  - name: "Work"
+    link: "/work.html"
 
 camino:
   doc_img_url: "/images/cwp/"
