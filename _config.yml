@@ -19,10 +19,31 @@ navigation:
   - name: "Blog"
     link: "/blog.html"
 
-font: 'Inter'
-navbar: '#000000'
-body:
-  light: '#ffffff'
-  dark: '#212121'
+camino:
+  doc_img_url: "/images/cwp/"
+  cover_img_url: "/images/covers/"
+  nav_profile:
+    img_url: "/images/profile.jpg"
+    flat: false
+  theme:
+    font: 'Inter'
+    navbar: '#000000'
+    body:
+      light: '#ffffff'
+      dark: '#212121'
+    accent:
+      light:
+        standard: "#0071e3"
+        highlight: "#0077ed"
+      dark:
+        standard: "#2997ff"
+        highlight: "#47a6ff"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
 
 url: "https://matthewygu.github.io"
