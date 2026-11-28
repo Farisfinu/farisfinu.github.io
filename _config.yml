@@ -1,0 +1,28 @@
+title: Matthew Gu
+author: Matthew Gu
+description: AI and Robotics | Computer Science & Industrial Engineering @ Northeastern
+
+remote_theme: matthewygu/camino
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-octicons
+  - jekyll-sitemap
+  - jekyll-feed
+
+webmaster_email: matthewguisme@gmail.com
+copyright: "© {{ site.time | date: '%Y' }} Matthew Gu. All rights reserved."
+
+navigation:
+  - name: "Home"
+    link: "/index.html"
+  - name: "Blog"
+    link: "/blog.html"
+
+font: 'Inter'
+navbar: '#000000'
+body:
+  light: '#ffffff'
+  dark: '#212121'
+
+url: "https://matthewygu.github.io"
